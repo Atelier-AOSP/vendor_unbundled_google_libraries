@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Төмөнкү менен туташты: %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Туташуу үчүн таптап коюңуз</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Туташпай жатат. Кайталоо үчүн басыңыз.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Туташууда…</string>
+</resources>

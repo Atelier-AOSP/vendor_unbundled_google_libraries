@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Nakakonekta sa %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">I-tap para kumonekta</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Hindi makakonekta. I-tap para subukan ulit.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Kumokonekta…</string>
+</resources>

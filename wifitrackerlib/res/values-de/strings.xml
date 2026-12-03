@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Mit %1$s verbunden</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Zum Verbinden tippen</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Verbindung nicht möglich. Tippe, um es noch einmal zu versuchen.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Verbindung wird hergestellt…</string>
+</resources>

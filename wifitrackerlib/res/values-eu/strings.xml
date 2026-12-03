@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s autentifikatzailearekin konektatuta</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Sakatu konektatzeko</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Ezin da konektatu. Berriro saiatzeko, sakatu hau.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Konektatzen…</string>
+</resources>

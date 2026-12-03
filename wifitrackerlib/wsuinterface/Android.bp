@@ -1,0 +1,16 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// AIDL shared with the Wi-Fi sign-up (WSU) service apps.
+java_library {
+    name: "wsuinterface",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.aidl",
+    ],
+    aidl: {
+        local_include_dirs: ["src"],
+    },
+    sdk_version: "system_current",
+}

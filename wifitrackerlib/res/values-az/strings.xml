@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s vasitəsilə qoşulub</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Qoşulmaq üçün toxunun</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Qoşulmaq mümkün deyil. Yenidən cəhd etmək üçün toxunun.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Qoşulur…</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s എന്നതുമായി കണക്‌റ്റ് ചെയ്യുക</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">കണക്‌റ്റ് ചെയ്യാൻ ടാപ്പ് ചെയ്യൂ</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">കണക്റ്റ് ചെയ്യാനാവുന്നില്ല. വീണ്ടും ശ്രമിക്കാൻ ടാപ്പ് ചെയ്യൂ.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">കണക്‌റ്റ് ചെയ്യുന്നു…</string>
+</resources>

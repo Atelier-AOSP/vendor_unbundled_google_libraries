@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">已連接至 %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">輕按即可連接</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">無法連線。輕按即可重試。</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">正在連線…</string>
+</resources>

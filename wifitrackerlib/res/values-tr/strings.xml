@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s ile bağlı</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Bağlanmak için dokunun</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Bağlanamıyor. Tekrar denemek için dokunun.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Bağlanıyor…</string>
+</resources>

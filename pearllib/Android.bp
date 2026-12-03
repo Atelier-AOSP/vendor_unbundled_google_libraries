@@ -1,0 +1,18 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "PearlLib",
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.aidl",
+    ],
+    aidl: {
+        local_include_dirs: ["src"],
+        generate_get_transaction_name: true,
+    },
+    use_resource_processor: true,
+    manifest: "AndroidManifest.xml",
+    static_libs: ["kotlinx_coroutines_android"],
+}

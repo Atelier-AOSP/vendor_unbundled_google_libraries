@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">‫%1$s کے ساتھ منسلک ہے</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">منسلک کرنے کیلئے تھپتھپائیں</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">منسلک نہیں ہو سکتا۔ دوبارہ کوشش کرنے کے لیے تھپتھپائیں۔</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">منسلک ہو رہا ہے…</string>
+</resources>

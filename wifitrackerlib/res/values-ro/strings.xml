@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Conectată la %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Atinge pentru a te conecta</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Nu se poate conecta. Atinge pentru a reîncerca.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Se conectează…</string>
+</resources>

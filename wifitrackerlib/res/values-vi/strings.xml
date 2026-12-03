@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Đã kết nối với %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Nhấn để kết nối</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Không thể kết nối. Nhấn để thử lại.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Đang kết nối…</string>
+</resources>

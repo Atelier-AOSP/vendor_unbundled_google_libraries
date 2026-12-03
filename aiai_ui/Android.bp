@@ -1,0 +1,10 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Client of the Android System Intelligence content suggestions service, used by the
+// screenshot notification smart actions.
+java_library {
+    name: "aiai-ui",
+    srcs: ["src/**/*.java"],
+}

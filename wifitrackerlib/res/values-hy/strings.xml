@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Միացված է %1$s-ի միջոցով</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Հպեք՝ միանալու համար</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Չհաջողվեց միանալ։ Հպեք՝ կրկնելու համար։</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Միացում…</string>
+</resources>

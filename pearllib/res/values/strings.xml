@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Flattened component name of the Pearl action service. -->
+    <string name="config_action_service" translatable="false"></string>
+    <!-- Package name of the Pearl app. -->
+    <string name="config_pearl_package" translatable="false"></string>
+    <!-- Stock ships this string empty in every locale. -->
+    <string name="reminder_description"></string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s से कनेक्ट किया गया</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">कनेक्ट करने के लिए टैप करें</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">कनेक्ट नहीं हो पा रहा है. फिर से कोशिश करने के लिए टैप करें.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">कनेक्ट हो रहा है…</string>
+</resources>

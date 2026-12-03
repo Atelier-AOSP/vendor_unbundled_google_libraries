@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Imeunganishwa na %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Gusa ili uunganishe</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Imeshindwa kuunganisha. Gusa ili ujaribu tena.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Inaunganisha…</string>
+</resources>

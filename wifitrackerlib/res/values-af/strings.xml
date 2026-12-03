@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Gekoppel met %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Tik om te koppel</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Kan nie koppel nie. Tik om weer te probeer.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Koppel tans …</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">מחובר עם %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">יש ללחוץ כדי להתחבר</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">לא ניתן להתחבר. יש ללחוץ כדי לנסות שוב.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">מתבצעת התחברות…</string>
+</resources>

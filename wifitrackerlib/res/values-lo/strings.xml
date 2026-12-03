@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">ເຊື່ອມຕໍ່ກັບ %1$s ແລ້ວ</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">ແຕະເພື່ອເຊື່ອມຕໍ່</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">ບໍ່ສາມາດເຊື່ອມຕໍ່ໄດ້. ແຕະເພື່ອລອງໃໝ່.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">ກຳລັງເຊື່ອມຕໍ່…</string>
+</resources>

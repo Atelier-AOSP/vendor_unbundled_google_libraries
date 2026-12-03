@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Tengt við %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Ýttu til að tengjast</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Ekki tókst að tengjast. Ýttu til að reyna aftur.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Tengist…</string>
+</resources>

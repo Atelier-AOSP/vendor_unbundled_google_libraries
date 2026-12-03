@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Povezano z: %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Dotaknite se za vzpostavitev povezave</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Povezave ni mogoče vzpostaviti. Dotaknite se, če želite poskusiti znova.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Povezovanje …</string>
+</resources>

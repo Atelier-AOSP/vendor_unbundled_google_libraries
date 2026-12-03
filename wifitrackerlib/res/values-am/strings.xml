@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">ከ%1$s ጋር ተገናኝቷል</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">ለማገናኘት መታ ያድርጉ</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">መገናኘት አልቻለም። እንደገና ለመሞከር መታ ያድርጉ።</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">በመገናኘት ላይ…</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s உடன் இணைக்கப்பட்டது</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">இணைக்க தட்டவும்</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">இணைக்க முடியவில்லை. மீண்டும் முயல தட்டவும்.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">இணைக்கிறது…</string>
+</resources>

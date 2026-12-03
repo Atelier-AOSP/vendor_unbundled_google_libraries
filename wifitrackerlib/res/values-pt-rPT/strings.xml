@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Ligado ao fornecedor %1$s.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Toque para ligar.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Não é possível ligar. Toque para tentar novamente.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">A ligar…</string>
+</resources>

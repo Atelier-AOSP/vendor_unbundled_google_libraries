@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$sతో కనెక్ట్ అయింది</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">కనెక్ట్ చేయడానికి ట్యాప్ చేయండి</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">కనెక్ట్ చేయడం సాధ్యపడదు. మళ్ళీ ట్రై చేయడానికి ట్యాప్ చేయండి.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">కనెక్ట్ అవుతోంది…</string>
+</resources>

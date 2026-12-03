@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Conectada a %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Toca para establecer conexión</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Non se puido establecer conexión. Toca e téntao de novo.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Conectando…</string>
+</resources>

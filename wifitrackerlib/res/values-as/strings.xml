@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$sৰ সৈতে সংযোগ কৰা হৈছে</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">সংযোগ কৰিবলৈ টিপক</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">সংযোগ কৰিব নোৱাৰি। পুনৰ চেষ্টা কৰিবলৈ টিপক।</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">সংযোগ কৰি থকা হৈছে…</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s에 연결됨</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">탭하여 연결</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">연결할 수 없음. 탭하여 다시 시도</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">연결 중…</string>
+</resources>

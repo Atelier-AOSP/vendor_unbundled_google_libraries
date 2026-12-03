@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Падключана да сеткі \"%1$s\"</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Націсніце для падключэння</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Не ўдалося падключыцца. Паўтарыце спробу.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Ідзе падключэнне…</string>
+</resources>

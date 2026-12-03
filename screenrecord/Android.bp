@@ -1,0 +1,17 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Client of the Pixel Camera stream provider service used by the screen recorder.
+java_library {
+    name: "ScreenRecordCameraLib",
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.aidl",
+    ],
+    aidl: {
+        local_include_dirs: ["src"],
+        include_dirs: ["frameworks/native/aidl/gui"],
+    },
+    static_libs: ["kotlinx_coroutines_android"],
+}

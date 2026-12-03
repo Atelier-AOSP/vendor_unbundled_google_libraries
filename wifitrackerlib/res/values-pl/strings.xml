@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Połączono z: %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Kliknij, by połączyć</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Nie można połączyć. Spróbuj ponownie.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Łączę…</string>
+</resources>

@@ -1,0 +1,9 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+java_library {
+    name: "SettingsGoogleLib",
+    srcs: ["src/**/*.kt"],
+    libs: ["SettingsLib"],
+}

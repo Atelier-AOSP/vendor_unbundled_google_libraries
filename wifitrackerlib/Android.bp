@@ -1,0 +1,15 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Wi-Fi sign-up (WSU) entries for the Settings Wi-Fi picker and network details pages.
+android_library {
+    name: "GoogleWifiTrackerLib",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    use_resource_processor: true,
+    // Settings links WifiTrackerLib statically already.
+    libs: ["WifiTrackerLib"],
+    static_libs: ["wsuinterface"],
+}

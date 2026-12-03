@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Ühendatud teenusepakkujaga %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Puudutage ühendamiseks</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Ei saa ühendust luua. Puudutage uuesti proovimiseks.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Ühendamine …</string>
+</resources>

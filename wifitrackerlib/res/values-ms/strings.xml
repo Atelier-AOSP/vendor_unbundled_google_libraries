@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Disambungkan dengan %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Ketik untuk sambung</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Gagal disambungkan. Ketik untuk mencuba lagi.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Menyambung…</string>
+</resources>

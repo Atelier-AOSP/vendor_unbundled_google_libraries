@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s සමග සම්බන්ධ විය</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">සම්බන්ධ වීමට තට්ටු කරන්න</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">සම්බන්ධ විය නොහැකිය. නැවත උත්සාහ කිරීමට තට්ටු කරන්න.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">සබැඳෙමින්…</string>
+</resources>

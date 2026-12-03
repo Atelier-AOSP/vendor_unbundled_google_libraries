@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">%1$s に接続</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">タップして接続</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">接続できません。タップしてもう一度お試しください。</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">接続中…</string>
+</resources>

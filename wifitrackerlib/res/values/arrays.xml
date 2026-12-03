@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Packages whose WSU service the Wi-Fi picker binds. Stock also copies this array,
+         unchanged, into every locale; those copies are not imported. -->
+    <string-array name="wifitrackerlib_wsu_service_provider_packages">
+        <item>com.google.android.apps.carrier.carrierwifi</item>
+    </string-array>
+</resources>

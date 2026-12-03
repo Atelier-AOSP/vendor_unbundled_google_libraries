@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Verbonden met %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Tikken om verbinding te maken</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Kan geen verbinding maken. Tik om het opnieuw te proberen.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Verbinden…</string>
+</resources>

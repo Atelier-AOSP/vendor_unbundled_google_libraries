@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifitrackerlib_connected_with_wsu_authenticator">Повезано са добављачем %1$s</string>
+    <string name="wifitrackerlib_wsu_entry_summary_not_provisioned">Додирните да бисте се повезали</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provision_error">Повезивање није успело. Пробајте опет.</string>
+    <string name="wifitrackerlib_wsu_entry_summary_provisioning">Повезује се…</string>
+</resources>
